@@ -1,0 +1,11 @@
+{
+  "version": "local",
+  "updatedAt": "Conteudo institucional",
+  "headline": "Synapse | Manufacturing Smart System",
+  "body": "Novidades, melhorias e orientacoes do produto aparecem aqui para sua equipe.",
+  "items": [
+    { "label": "Produto", "title": "Novidades do sistema", "text": "A ART Solutions pode publicar comunicados, melhorias e orientacoes para os usuarios dos pacotes comerciais." },
+    { "label": "Operacao", "title": "Ambientes separados", "text": "Use homologacao para validar as mudancas antes de liberar uma nova versao em producao." },
+    { "label": "Suporte", "title": "Conteudo atualizado online", "text": "Quando o endereco de novidades estiver configurado, este painel sera atualizado automaticamente sem reinstalar o sistema." }
+  ]
+}

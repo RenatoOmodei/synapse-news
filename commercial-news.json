@@ -1,11 +1,11 @@
 {
-  "version": "local",
-  "updatedAt": "Conteudo institucional",
-  "headline": "Synapse | Manufacturing Smart System",
-  "body": "Novidades, melhorias e orientacoes do produto aparecem aqui para sua equipe.",
+  "version": "2026.12.17.3",
+  "updatedAt": "17/12/2026",
+  "headline": "Novidades do Synapse",
+  "body": "Acompanhe melhorias, orientacoes de operacao e canais de suporte do sistema.",
   "items": [
-    { "label": "Produto", "title": "Novidades do sistema", "text": "A ART Solutions pode publicar comunicados, melhorias e orientacoes para os usuarios dos pacotes comerciais." },
-    { "label": "Operacao", "title": "Ambientes separados", "text": "Use homologacao para validar as mudancas antes de liberar uma nova versao em producao." },
-    { "label": "Suporte", "title": "Conteudo atualizado online", "text": "Quando o endereco de novidades estiver configurado, este painel sera atualizado automaticamente sem reinstalar o sistema." }
+    { "label": "Novidades do sistema", "title": "Cronograma de produção", "text": "Use o cronograma para acompanhar pedidos, processos, datas previstas e gargalos. O exemplo visual utiliza somente dados demonstrativos, sem informações da MGE.", "imageUrl": "https://renatoomodei.github.io/synapse-news/imagens/cronograma-exemplo.png", "mediaHint": "Vídeo de simulação do cronograma pode ser adicionado neste canal." },
+    { "label": "Operação", "title": "Produção e homologação", "text": "O ambiente de homologação permite testar alterações com segurança antes da publicação em produção. Isso reduz riscos e mantém a operação principal estável." },
+    { "label": "Suporte", "title": "Precisa de ajuda?", "text": "Em caso de dúvidas, erros ou necessidade de orientação, entre em contato com o suporte da ART Solutions pelo canal de atendimento contratado." }
   ]
 }

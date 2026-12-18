@@ -6,6 +6,6 @@
   "items": [
     { "label": "Novidades do sistema", "title": "Cronograma de produção", "text": "Use o cronograma para acompanhar pedidos, processos, datas previstas e gargalos. O exemplo visual utiliza somente dados demonstrativos, sem informações da MGE.", "imageUrl": "https://renatoomodei.github.io/synapse-news/imagens/cronograma-exemplo.png", "mediaHint": "Vídeo de simulação do cronograma pode ser adicionado neste canal." },
     { "label": "Operação", "title": "Produção e homologação", "text": "O ambiente de homologação permite testar alterações com segurança antes da publicação em produção. Isso reduz riscos e mantém a operação principal estável." },
-    { "label": "Suporte", "title": "Precisa de ajuda?", "text": "Em caso de dúvidas, erros ou necessidade de orientação, entre em contato com o suporte da ART Solutions pelo canal de atendimento contratado." }
+    { "label": "Suporte", "title": "Precisa de ajuda?", "text": "Em caso de dúvidas, erros ou necessidade de orientação, entre em contato com o administrador do sistema." }
   ]
 }
